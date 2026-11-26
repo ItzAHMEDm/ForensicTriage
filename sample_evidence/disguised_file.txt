@@ -1,0 +1,2 @@
+%PDF-1.4
+% Disguised sample PDF header stored with .txt extension for triage anomaly test.
